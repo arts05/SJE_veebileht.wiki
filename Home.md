@@ -10,4 +10,5 @@ Liikmed on:
 Näiteks kasutatud materjal (peale main branchis olevate teooria failide):  
 * [CSS](https://www.w3schools.com/css)  
 * [HTML](https://www.w3schools.com/html)  
+* [CSSi colormix](https://color-mix.style)
 
